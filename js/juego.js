@@ -387,7 +387,7 @@ function atenderObligacion(tarea, tarjeta) {
     energia = Math.max(0, energia - tarea.energia);
     obligacionesAtendidas++;
 
-    // BLOQUEO ALEATORIO ENTRE 10 Y 20 SEGUNDOS
+    // // BLOQUEO FIJO DE 10 SEGUNDOS PARA TODAS LAS OBLIGACIONES
     const duracionBloqueo = 10;
 
     bloqueadoHasta = performance.now() + duracionBloqueo * 1000;
