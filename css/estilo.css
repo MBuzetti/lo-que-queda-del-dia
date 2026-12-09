@@ -302,3 +302,60 @@ header p {
 footer {
     margin-top: 6px;
 }
+
+
+
+/* COMPACTAR PARTE SUPERIOR Y AGRANDAR EL DIBUJO */
+
+body {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+header {
+    margin-bottom: 3px;
+    padding-bottom: 3px;
+}
+
+header h1 {
+    font-size: 22px;
+    letter-spacing: -1px;
+}
+
+header p {
+    margin-top: 1px;
+    font-size: 10px;
+}
+
+.informacion {
+    margin-bottom: 3px;
+}
+
+.reloj strong {
+    font-size: 22px;
+}
+
+.energia {
+    width: 200px;
+}
+
+.energia strong {
+    font-size: 15px;
+    margin: 2px 0;
+}
+
+.dibujo {
+    padding: 6px;
+}
+
+.herramientas {
+    padding: 8px 14px;
+}
+
+.encabezado-dibujo {
+    padding-bottom: 4px;
+}
+
+footer {
+    margin-top: 3px;
+}
