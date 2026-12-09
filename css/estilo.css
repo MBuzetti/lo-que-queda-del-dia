@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e8e4dc;
+    color: #292824;
+    font-family: 'IBM Plex Mono', monospace;
+    padding: 35px 6%;
+}
+
+header {
+    border-bottom: 1px solid #888477;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 38px;
+    font-weight: normal;
+    letter-spacing: -1.5px;
+    text-transform: uppercase;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #777268;
+    text-transform: uppercase;
+}
+
+.informacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.informacion span,
+.encabezado-dibujo,
+footer {
+    font-family: monospace;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.reloj strong {
+    display: block;
+    font-family: monospace;
+    font-size: 38px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.energia {
+    width: 220px;
+}
+
+.energia strong {
+    display: block;
+    font-family: monospace;
+    font-size: 20px;
+    font-weight: normal;
+    margin: 5px 0;
+}
+
+.barra {
+    width: 100%;
+    height: 5px;
+    background-color: #c9c4b9;
+}
+
+.nivel-energia {
+    width: 50%;
+    height: 100%;
+    background-color: #55534c;
+}
+
+.dibujo {
+    background-color: #f5f1e8;
+    border: 1px solid #c9c3b7;
+    padding: 15px;
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.encabezado-dibujo {
+    display: flex;
+    justify-content: space-between;
+    color: #777268;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #d8d2c6;
+}
+
+#lienzo {
+    display: block;
+    width: 100%;
+    height: 480px;
+
+    background-color: #f3eee3;
+    background-image: url("../assets/textures/papel.jpg");
+    background-repeat: repeat;
+    background-size: cover;
+    background-position: center;
+
+    cursor: url("../assets/cursors/lapiz.svg") 14 40, auto;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    color: #777268;
+}
+/* BARRA DE HERRAMIENTAS */
+
+.herramientas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 14px 18px;
+    background: #dcd7cd;
+    border-bottom: 1px solid #bcb6aa;
+}
+
+.grupo-herramienta {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.grupo-herramienta > span {
+    font-size: 11px;
+    font-weight: 700;
+    margin-right: 8px;
+}
+
+.grosor {
+    padding: 8px 12px;
+    border: 1px solid #292824;
+    background: transparent;
+    color: #292824;
+    font-family: inherit;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.grosor.activo {
+    background: #292824;
+    color: #f3eee3;
+}
+
+.color {
+    width: 25px;
+    height: 25px;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.color.activo {
+    outline: 2px solid #292824;
+    outline-offset: 4px;
+    transform: scale(1.15);
+}
+
+.color:hover {
+    transform: scale(1.15);
+}
+
+.grosor:hover {
+    background: #292824;
+    color: #f3eee3;
+}
+
+@media (max-width: 600px) {
+    .herramientas {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .grupo-herramienta {
+        flex-wrap: wrap;
+    }
+}

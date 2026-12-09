@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lo que queda del día</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>LO QUE QUEDA DEL DÍA</h1>
+        <p>Una simulación del tiempo libre</p>
+    </header>
+
+    <main>
+        <section class="informacion">
+            <div class="reloj">
+                <span>HORA</span>
+                <strong id="reloj">16:00</strong>
+            </div>
+
+            <div class="energia">
+                <span>ENERGÍA DISPONIBLE</span>
+                <strong id="energia">40 %</strong>
+                <div class="barra">
+                    <div class="nivel-energia"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dibujo">
+            <div class="encabezado-dibujo">
+    <span>ESPACIO DE CREACIÓN</span>
+    <span>16:00 — 00:00</span>
+</div>
+
+<div class="herramientas">
+
+    <div class="grupo-herramienta">
+        <span>GROSOR</span>
+        <button class="grosor activo" data-grosor="1">FINO</button>
+        <button class="grosor" data-grosor="2">MEDIO</button>
+        <button class="grosor" data-grosor="3">GRUESO</button>
+    </div>
+
+    <div class="grupo-herramienta">
+        <span>COLOR</span>
+        <button class="color activo" data-color="#292824" style="background:#292824"></button>
+        <button class="color" data-color="#d83232" style="background:#d83232"></button>
+        <button class="color" data-color="#2865c7" style="background:#2865c7"></button>
+        <button class="color" data-color="#ed8b24" style="background:#ed8b24"></button>
+        <button class="color" data-color="#39834a" style="background:#39834a"></button>
+        <button class="color" data-color="#873db5" style="background:#873db5"></button>
+    </div>
+
+</div>
+
+<canvas id="lienzo"></canvas>
+        </section>
+
+        <footer>
+            <span>TIEMPO DE CREACIÓN: <strong>00:00</strong></span>
+            <span>OBLIGACIONES ATENDIDAS: <strong>0</strong></span>
+        </footer>
+    </main>
+
+    <script src="js/juego.js"></script>
+</body>
+</html>

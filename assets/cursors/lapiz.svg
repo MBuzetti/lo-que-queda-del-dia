@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#98734d"/>
+      <stop offset="0.25" stop-color="#e1c49a"/>
+      <stop offset="0.55" stop-color="#c6a477"/>
+      <stop offset="0.8" stop-color="#ead2a9"/>
+      <stop offset="1" stop-color="#8b6948"/>
+    </linearGradient>
+
+    <linearGradient id="graphite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#242424"/>
+      <stop offset="0.5" stop-color="#77736d"/>
+      <stop offset="1" stop-color="#1c1c1c"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+  </defs>
+
+  <g transform="rotate(42 24 24)">
+    <!-- Sombra -->
+    <path d="M19 5 L29 5 L29 36 L24 44 L19 36 Z"
+          fill="#000" opacity=".25" filter="url(#shadow)"
+          transform="translate(1.5 1.5)"/>
+
+    <!-- Cuerpo de madera -->
+    <path d="M19 5 L29 5 L29 36 L24 44 L19 36 Z"
+          fill="url(#wood)" stroke="#59442f" stroke-width=".8"/>
+
+    <!-- Caras del lápiz -->
+    <path d="M19 5 L22 5 L22 40 L24 44 L19 36 Z"
+          fill="#9e7951" opacity=".65"/>
+    <path d="M25 5 L29 5 L29 36 L24 44 L26 36 Z"
+          fill="#f0d8af" opacity=".55"/>
+
+    <!-- Veta de madera -->
+    <path d="M21 9 L21 34" stroke="#795b3b" stroke-width=".45" opacity=".6"/>
+    <path d="M27 8 L27 33" stroke="#fff1d7" stroke-width=".6" opacity=".7"/>
+
+    <!-- Punta de madera -->
+    <path d="M19 36 L24 44 L29 36"
+          fill="#d5b58a" stroke="#59442f" stroke-width=".7"/>
+
+    <!-- Mina -->
+    <path d="M22.2 41.1 L24 47 L25.8 41.1 Z"
+          fill="url(#graphite)" stroke="#252525" stroke-width=".5"/>
+
+    <!-- Borde superior -->
+    <path d="M19 5 L29 5 L29 8 L19 8 Z"
+          fill="#5d5144" opacity=".8"/>
+    <path d="M19 5 L29 5" stroke="#e9d6b9" stroke-width=".8"/>
+  </g>
+</svg>
