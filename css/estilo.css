@@ -249,3 +249,26 @@ footer {
     flex: 0 0 auto;
     margin-top: var(--separacion);
 }
+/* COMPACTAR ENCABEZADO Y RELOJ */
+
+header {
+    margin-bottom: 6px;
+    padding-bottom: 8px;
+}
+
+header h1 {
+    line-height: 1;
+}
+
+header p {
+    margin-top: 4px;
+}
+
+.informacion {
+    margin-bottom: 6px;
+}
+
+.reloj strong {
+    margin-top: 2px;
+    line-height: 1;
+}
