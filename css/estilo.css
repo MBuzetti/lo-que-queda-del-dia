@@ -359,3 +359,20 @@ header p {
 footer {
     margin-top: 3px;
 }
+
+
+.goma {
+    padding: 8px 12px;
+    border: 1px solid #292824;
+    background: transparent;
+    color: #292824;
+    font-family: inherit;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.goma:hover,
+.goma.activo {
+    background: #292824;
+    color: #f3eee3;
+}
