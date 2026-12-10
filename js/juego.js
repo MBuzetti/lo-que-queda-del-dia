@@ -9,6 +9,8 @@ let ultimoY = 0;
 let grosorLapiz = 1;
 let colorLapiz = "#292824";
 
+let gomaActiva = false;
+
 document.querySelectorAll(".grosor").forEach(boton => {
     boton.addEventListener("click", () => {
         grosorLapiz = Number(boton.dataset.grosor);
@@ -24,6 +26,8 @@ document.querySelectorAll(".grosor").forEach(boton => {
 document.querySelectorAll(".color").forEach(boton => {
     boton.addEventListener("click", () => {
         colorLapiz = boton.dataset.color;
+        gomaActiva = false;
+        document.getElementById("goma").classList.remove("activo");
 
         document.querySelectorAll(".color").forEach(b => {
             b.classList.remove("activo");
@@ -32,7 +36,11 @@ document.querySelectorAll(".color").forEach(boton => {
         boton.classList.add("activo");
     });
 });
-
+// GOMA
+document.getElementById("goma").addEventListener("click", (e) => {
+    gomaActiva = !gomaActiva;
+    e.currentTarget.classList.toggle("activo", gomaActiva);
+});
 // TIEMPO
 const DURACION = 8 * 60 * 1000;
 const INICIO = 16 * 60;
@@ -195,6 +203,28 @@ lienzo.addEventListener("pointermove", (evento) => {
         2: 3,
         3: 6
     };
+
+    ctx.beginPath();
+    ctx.moveTo(ultimoX, ultimoY);
+    ctx.lineTo(p.x, p.y);
+
+    if (gomaActiva) {
+        ctx.globalCompositeOperation = "destination-out";
+        ctx.lineWidth = grosores[grosorLapiz] * 8;
+    } else {
+        ctx.globalCompositeOperation = "source-over";
+        ctx.lineWidth = grosores[grosorLapiz];
+        ctx.strokeStyle = colorLapiz;
+    }
+
+    ctx.globalAlpha = 1;
+    ctx.stroke();
+
+    ctx.globalCompositeOperation = "source-over";
+
+    ultimoX = p.x;
+    ultimoY = p.y;
+});
 
     ctx.beginPath();
     ctx.moveTo(ultimoX, ultimoY);
