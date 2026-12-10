@@ -411,6 +411,6 @@ footer {
 /* RELOJ AL LADO DE LA ENERGÍA */
 
 .informacion {
-    justify-content: flex-start;
+    justify-content: flex-end;
     gap: 50px;
 }
