@@ -376,3 +376,41 @@ footer {
     background: #292824;
     color: #f3eee3;
 }
+
+
+/* LETRAS MÁS ANCHAS */
+
+body {
+    letter-spacing: 1px;
+}
+
+header h1 {
+    letter-spacing: 3px;
+}
+
+header p {
+    letter-spacing: 2px;
+}
+
+.informacion span,
+.encabezado-dibujo,
+footer {
+    letter-spacing: 2px;
+}
+
+.reloj strong,
+.energia strong {
+    letter-spacing: 2px;
+}
+
+.grosor,
+.goma {
+    letter-spacing: 1px;
+}
+
+/* RELOJ AL LADO DE LA ENERGÍA */
+
+.informacion {
+    justify-content: flex-start;
+    gap: 50px;
+}
