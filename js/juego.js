@@ -59,6 +59,7 @@ let bloqueadoHasta = 0;
 let proximaNotificacion = 20000;
 let notificacionActiva = false;
 let estadoHasta = 0;
+let ignoradasSeguidas = 0;
 
 // TAREAS Y COSTOS
 const tareas = [
@@ -387,7 +388,12 @@ contenedorNotificaciones.classList.add("activa");
     `;
 
     contenedorNotificaciones.appendChild(tarjeta);
-
+    if (ignoradasSeguidas >= 1) {
+        const botonIgnorar = tarjeta.querySelector(".ignorar");
+        botonIgnorar.disabled = true;
+        botonIgnorar.style.opacity = "0.3";
+        botonIgnorar.style.pointerEvents = "none";
+    }
     tarjeta.querySelector(".atender").addEventListener("click", () => {
         atenderObligacion(tarea, tarjeta);
     });
@@ -400,7 +406,7 @@ contenedorNotificaciones.classList.add("activa");
 // ATENDER OBLIGACIÓN
 function atenderObligacion(tarea, tarjeta) {
     if (terminado) return;
-
+ignoradasSeguidas = 0;
     energia = Math.max(0, energia - tarea.energia);
     obligacionesAtendidas++;
 
@@ -427,7 +433,8 @@ function atenderObligacion(tarea, tarjeta) {
 // IGNORAR OBLIGACIÓN
 function ignorarObligacion(tarjeta) {
     if (terminado) return;
-
+ ignoradasSeguidas++;
+    
     tarjeta.remove();
     contenedorNotificaciones.classList.remove("activa");
     notificacionActiva = false;
