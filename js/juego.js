@@ -226,19 +226,6 @@ lienzo.addEventListener("pointermove", (evento) => {
     ultimoY = p.y;
 });
 
-    ctx.beginPath();
-    ctx.moveTo(ultimoX, ultimoY);
-    ctx.lineTo(p.x, p.y);
-
-    ctx.lineWidth = grosores[grosorLapiz];
-    ctx.strokeStyle = colorLapiz;
-    ctx.globalAlpha = 1;
-
-    ctx.stroke();
-
-    ultimoX = p.x;
-    ultimoY = p.y;
-});
 
 // DETENER DIBUJO
 lienzo.addEventListener("pointerup", () => {
